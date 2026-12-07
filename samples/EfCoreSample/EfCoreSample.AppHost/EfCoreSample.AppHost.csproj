@@ -5,7 +5,7 @@
     <AspireUseCliBundle>true</AspireUseCliBundle>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Aspire.Hosting.JavaScript" Version="17.0.0" />
+    <PackageReference Include="Aspire.Hosting.JavaScript" Version="17.0.1" />
     <PackageReference Include="Aspire.Hosting.PostgreSQL" Version="17.0.0" />
     <ProjectReference
       Include="../EfCoreSample.WinAppClient/EfCoreSample.WinAppClient.csproj"
